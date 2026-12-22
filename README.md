@@ -1,4 +1,3 @@
-This project is for educational and quantitative research purposes only and does not constitute investment advice.
 # NSE Altman Z-Score & Multibagger Catalyst Screener
 
 An automated two-script Python pipeline that screens NSE-listed non-financial equities for **balance sheet solvency (5-Factor Altman Z-Score)** over a rolling 12-quarter window, then ranks surviving companies using a **100-point Multibagger Catalyst Model**.
@@ -30,3 +29,5 @@ python altman_screener.py
 
 # Step 2: Run the Multibagger catalyst scorer on the generated Excel file
 python multibagger_extractor.py
+
+This project is for educational and quantitative research purposes only and does not constitute investment advice.
